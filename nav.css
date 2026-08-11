@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: palegoldenrod;
+    display: flex;
+    justify-content: space-between;
+    /* text-align: center; */
+    padding: 15px;
+    align-items: center;
+}
+
+nav ul{
+    list-style: none;
+    display: flex;
+    /* padding: 20px 40px;
+    margin: 20px; */
+}
+
+nav ul li{
+    padding: 20px;
+    /* margin: 20px; */
+}
+
+button{
+    padding: 15px;
+    border-radius: 15px;
+    border: 5px;
+}

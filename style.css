@@ -1,0 +1,48 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.section1{
+    padding: 100px;
+    background-color: seagreen;
+}
+
+.section2{
+    padding: 100px;
+    background-color: darkblue;
+}
+
+.section3{
+    padding: 100px;
+    background-color: palevioletred;
+}
+
+@media screen and (min-width: 0px) and (max-width: 480px) {
+   .section1{
+    background-color: blue;
+   }
+
+   .section2{
+    background-color: brown;
+   }
+
+   .section3{
+    background-color: yellow;
+   }
+}
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+   .section1{
+    background-color: violet;
+   }
+
+   .section2{
+    background-color: indigo;
+   }
+
+   .section3{
+    background-color: darkolivegreen;
+   }
+}
